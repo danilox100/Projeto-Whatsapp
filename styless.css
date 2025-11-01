@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+     background-size: cover;
+     background-image: url(./assets/WhatsApp\ Image\ 2025-10-31\ at\ 10.46.59.jpeg)
+  
+}
+
+h1 {
+    margin-top: 20px;
+    color: rgb(197, 37, 19);
+    font-size: 25px;
+}
+
+img{
+    width: 70px;
+    margin-top:20px;
+}
+
+button{
+    margin-left:50px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(8, 112, 182);
+    color: white;
+    display: flex;
+    cursor: pointer;
+   
+}
+
+.container{
+    margin: 20x ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+form{
+    padding:30px;
+    background-color: rgb(232, 106, 2);
+    border-radius: 30px;
+    margin-top:50px;
+}
+
+.my-input{
+    background-color: rgb(203, 224, 243);
+}
+
+label{
+    color: white;
+}

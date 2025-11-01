@@ -1,0 +1,29 @@
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Enviar WhatsApp</title>
+  <link rel="stylesheet" href="styless.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+   <h2>
+    <img src="/assets/Assaí_Atacadista_logo_2024.svg.png" alt="logo-assai">
+   </h2> 
+  <h1>Enviar mensagem pelo WhatsApp</h1>
+  <form onsubmit="enviarMensagem(); return false;">
+    <label><b>Número (com DDD e país):</b></label><br>
+    <input type="text" id="numero" placeholder="Ex: 5599999999999" class="my-input"><br><br>
+    
+    <label><b>Mensagem:</b></label><br>
+    <textarea id="mensagem" rows="4" cols="40" class="my-input"></textarea><br><br>
+    
+    <button type="submit">Enviar via WhatsApp</button>
+  </form>
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
